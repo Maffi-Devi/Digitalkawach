@@ -5,13 +5,16 @@ import os
 import re
 import requests
 import hashlib
+import secrets
 import base64
 import json
 from datetime import datetime, timedelta
 from urllib.parse import urlencode
 
 app = Flask(__name__)
-app.secret_key = os.environ.get('SESSION_SECRET', 'digitalkawach-secret-key')
+# Session secret must come from the environment. If it is missing, use a random
+# one so sessions cannot be forged (users are simply logged out on restart).
+app.secret_key = os.environ.get('SESSION_SECRET') or secrets.token_hex(32)
 CORS(app)
 
 VIRUSTOTAL_API_KEY = os.environ.get('VIRUSTOTAL_API_KEY')
