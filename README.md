@@ -4,7 +4,7 @@
 
 **AI scam detection for SMS, calls, links and email, built for Indian users**
 
-<p><img<img src="docs/demo.gif" alt="DigitalKawach website: awareness hub and the Check Before You Trust tool" width="880"></p>
+<p><img src="docs/demo.gif" alt="DigitalKawach website: awareness hub and the Check Before You Trust tool" width="880"></p>
 
 [![Website](https://img.shields.io/badge/Website-digitalkawach.com-2563eb?style=for-the-badge)](https://digitalkawach.com)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
