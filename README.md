@@ -4,13 +4,13 @@
 
 **AI scam detection for SMS, calls, links and email, built for Indian users**
 
+<img src="docs/demo.gif" alt="DigitalKawach website: awareness hub and the Check Before You Trust tool" width="880">
+
 [![Website](https://img.shields.io/badge/Website-digitalkawach.com-2563eb?style=for-the-badge)](https://digitalkawach.com)
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Flask](https://img.shields.io/badge/Flask-3.0-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
 [![Groq](https://img.shields.io/badge/LLM-Groq%20LLaMA-f55036?style=for-the-badge)](https://groq.com/)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-API-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/)
-
-<img src="docs/demo.gif" alt="DigitalKawach website: awareness hub and the Check Before You Trust tool" width="860">
 
 </div>
 
